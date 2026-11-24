@@ -23,8 +23,8 @@ const EVENT_CONFIGS = {
   },
   Any: {
     name: "Any",
-    keywords: "ANY HAPPY IN HANYU",
-    hashtags: "#WorldCharacterSummitInHanyu2026\n#ANY",
+    keywords: "FRESH DAY WITH ANY",
+    hashtags: "#KleanandKareXAny",
   },
   EmiBonnieAny: {
     name: "EmiBonnieAny",
