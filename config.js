@@ -13,8 +13,8 @@ const EVENT_CONFIGS = {
   },
   Emi: {
     name: "Emi",
-    keywords: "NA",
-    hashtags: "#NA",
+    keywords: "CPS X EMI",
+    hashtags: "#EMIxCPSSiamCenter",
   },
   Bonnie: {
     name: "Bonnie",
