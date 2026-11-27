@@ -23,8 +23,8 @@ const EVENT_CONFIGS = {
   },
   Any: {
     name: "Any",
-    keywords: "FRESH DAY WITH ANY",
-    hashtags: "#KleanandKareXAny",
+    keywords: "ANY BEAUTY GARNIER",
+    hashtags: "#GarnierDoubleMaskxAny",
   },
   EmiBonnieAny: {
     name: "EmiBonnieAny",
