@@ -8,8 +8,8 @@ const DEFENSE_FALLBACK_URL = "/public/defense/clues.json";
 const EVENT_CONFIGS = {
   EmiBonnie: {
     name: "EmiBonnie",
-    keywords: "EMIBONNIEANY SHINE ON STARLYMPIC",
-    hashtags: "#GMMTVStarlympics2026",
+    keywords: "GET GLOWING With EmiBonnie",
+    hashtags: "#LOLLIGetGlowingxEmiBonnie",
   },
   Emi: {
     name: "Emi",
@@ -23,8 +23,8 @@ const EVENT_CONFIGS = {
   },
   Any: {
     name: "Any",
-    keywords: "ANY BEAUTY GARNIER",
-    hashtags: "#GarnierDoubleMaskxAny",
+    keywords: "ANY LOVES THE EARTH",
+    hashtags: "#GreenHug2026",
   },
   EmiBonnieAny: {
     name: "EmiBonnieAny",
