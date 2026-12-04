@@ -23,8 +23,8 @@ const EVENT_CONFIGS = {
   },
   Any: {
     name: "Any",
-    keywords: "CHANGAN BEST DEALS X ANY",
-    hashtags: "#CHANGANThailandxANY\n#CHANGANThailand",
+    keywords: "FOURTHANY MEDIHEAL POP UP",
+    hashtags: "#MEDIHEALxFourthAny\n#MEDIHEALThailand",
   },
   EmiBonnieAny: {
     name: "EmiBonnieAny",
